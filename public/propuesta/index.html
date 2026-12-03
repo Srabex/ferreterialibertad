@@ -62,7 +62,7 @@ h3{font-size:20px}
 .card h3{font-size:18px;margin-bottom:6px}
 .card p{font-size:14.5px;color:var(--tsuave)}
 table{width:100%;border-collapse:collapse;margin-top:20px;font-size:14.5px}
-th,td{border-bottom:1px solid var(--linea);padding:10px 12px;text-align:left;vertical-align:top}
+th,td{border-bottom:1px solid var(--linea);padding:8px 12px;text-align:left;vertical-align:top}
 th{font-weight:600;font-size:13px;color:var(--tsuave)}
 thead th{border-bottom:2px solid var(--tinta)}
 td.c,th.c{text-align:center;width:150px}
@@ -75,6 +75,12 @@ th.rec{color:var(--tinta)}
 .pagos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
 .pagos div{border:1px solid var(--linea);border-radius:10px;padding:12px 14px;font-size:13.5px}
 .pagos b{display:block;font:600 18px Fraunces,serif;margin-bottom:2px}
+.ahorro{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.ahorro div{border:1px solid var(--linea);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--tsuave)}
+.ahorro b{display:block;color:var(--tinta);font-size:14px}
+.ahorro span{display:block;margin:2px 0 6px}
+.ahorro em{font:600 17px Fraunces,serif;font-style:normal;color:var(--tinta)}
+.ahorro .si2{background:var(--msuave);border-color:var(--msuave)}
 .nota{font-size:13px;color:var(--tsuave);margin-top:14px}
 .aparte{display:grid;gap:12px;margin-top:18px}
 .aparte div{display:grid;grid-template-columns:200px 1fr;gap:16px;border-bottom:1px solid var(--linea);padding-bottom:12px}
@@ -193,14 +199,21 @@ th.rec{color:var(--tinta)}
       <tr><td>Página web de la ferretería</td><td class="c rec si">✓</td><td class="c si">✓</td></tr>
       <tr><td>Etapa 1: inventario y pedidos a proveedores</td><td class="c rec si">✓</td><td class="c si">✓</td></tr>
       <tr><td>Etapa 2: clientes, descuentos y cotizaciones</td><td class="c rec si">✓</td><td class="c no">—</td></tr>
-      <tr><td>Redes: Facebook e Instagram listos y publicaciones del mes</td><td class="c rec si">✓</td><td class="c no">—</td></tr>
-      <tr><td>Anuncios configurados y cuidados</td><td class="c rec si">✓</td><td class="c no">—</td></tr>
+      <tr><td>Redes: Facebook e Instagram listos y el contenido de cada mes (con IA y su identidad)</td><td class="c rec si">✓ 3 meses</td><td class="c">+ $3,000 al mes</td></tr>
+      <tr><td>Anuncios configurados y cuidados</td><td class="c rec si">✓ 3 meses</td><td class="c">+ $1,500 al mes</td></tr>
       <tr><td>Comisión sobre ventas que lleguen por la página y anuncios</td><td class="c rec">Desde el inicio</td><td class="c">Desde el inicio</td></tr>
       <tr><td><b>Inversión</b></td><td class="c rec"><span class="precio">$20,000<small>por los 3 meses</small></span></td><td class="c"><span class="precio">$6,000<small>el primer mes</small></span></td></tr>
     </tbody>
   </table>
-  <p class="nota">A precio normal, todo lo del Plan Arranque serían alrededor de $25,000.</p>
-  <h3 style="margin-top:22px">Cómo pagar el Plan Arranque</h3>
+  <div class="ahorro">
+    <div><b>Si lo arman por separado</b>
+      <span>Kickoff $6,000 · segundo mes de plataforma $6,000 · redes 3 × $3,000 · anuncios 3 × $1,500</span>
+      <em>$25,500 · como $8,500 al mes</em></div>
+    <div class="si2"><b>Con el Plan Arranque</b>
+      <span>Todo lo anterior por un solo precio</span>
+      <em>$20,000 · se ahorran $5,500</em></div>
+  </div>
+  <h3 style="margin-top:18px">Cómo pagar el Plan Arranque</h3>
   <div class="pagos">
     <div><b>$20,000</b>de contado al arrancar</div>
     <div><b>2 × $10,000</b>al arrancar y a mes y medio</div>
