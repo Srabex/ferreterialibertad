@@ -93,6 +93,10 @@ table.cmp tr.tot td{border-top:2px solid var(--tinta);font:600 22px Fraunces,ser
 .save{display:flex;justify-content:space-between;align-items:center;background:var(--msuave);border-radius:12px;padding:16px 22px;margin-top:16px}
 .save span{font-size:16px}
 .save b{font:600 30px Fraunces,serif}
+tr.excl td{color:var(--tsuave);background:var(--fondo)}
+tr.excl td.rec{background:#e9f1ee}
+.aviso{margin-top:18px;border:1.5px solid var(--palma);border-radius:10px;padding:12px 16px;font-size:14px;color:var(--tinta)}
+.aviso b{color:var(--palma)}
 .nota{font-size:13px;color:var(--tsuave);margin-top:14px}
 .aparte{display:grid;gap:12px;margin-top:18px}
 .aparte div{display:grid;grid-template-columns:200px 1fr;gap:16px;border-bottom:1px solid var(--linea);padding-bottom:12px}
@@ -211,13 +215,14 @@ table.cmp tr.tot td{border-top:2px solid var(--tinta);font:600 22px Fraunces,ser
       <tr><td>Página web de la ferretería</td><td class="c rec si">✓</td><td class="c si">✓</td></tr>
       <tr><td>Plataforma básica: inventario y pedidos a proveedores</td><td class="c rec si">✓</td><td class="c si">✓</td></tr>
       <tr><td>Plataforma completa: clientes, descuentos y cotizaciones</td><td class="c rec si">✓</td><td class="c no">—</td></tr>
+      <tr class="excl"><td><b>Caja y facturación</b> (para dejar Microsip)</td><td class="c rec">No incluida</td><td class="c">No incluida</td></tr>
       <tr><td>Facebook e Instagram</td><td class="c rec">Contenido los 3 meses</td><td class="c">Vestirlas: perfil, portada y 1–2 publicaciones</td></tr>
       <tr><td>Gestión de anuncios</td><td class="c rec si">✓ 3 meses</td><td class="c no">—</td></tr>
       <tr><td>Comisión sobre ventas que lleguen por la página y anuncios</td><td class="c rec">Desde el inicio</td><td class="c">Desde el inicio</td></tr>
       <tr><td><b>Inversión</b></td><td class="c rec"><span class="precio">$20,000<small>por los 3 meses</small></span></td><td class="c"><span class="precio">$6,000<small>el primer mes</small></span></td></tr>
     </tbody>
   </table>
-  <p class="lead" style="margin-top:26px">En la siguiente página: cuánto cuesta cada camino a 3 meses y cuánto se ahorran con el plan.</p>
+  <div class="aviso"><b>Importante:</b> la caja y la facturación (etapa 3) no están incluidas en ninguna de las dos opciones. Requieren su propio desarrollo y se cotizan aparte, al terminar la etapa 1.</div>
   <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>5</span></div>
 </section>
 
@@ -236,7 +241,7 @@ table.cmp tr.tot td{border-top:2px solid var(--tinta);font:600 22px Fraunces,ser
     </tbody>
   </table>
   <div class="save"><span>Con el Plan Arranque se ahorran</span><b>$4,000</b></div>
-  <p class="nota">En los dos caminos, lo que se invierta en anuncios se paga aparte, directo a Meta.</p>
+  <p class="nota">En los dos caminos, lo que se invierta en anuncios se paga aparte, directo a Meta. La caja y la facturación (etapa 3) se cotizan aparte.</p>
   <h3 style="margin-top:34px">Cómo pagar el Plan Arranque</h3>
   <div class="pagos">
     <div><b>$20,000</b>de contado al arrancar</div>
@@ -252,7 +257,7 @@ table.cmp tr.tot td{border-top:2px solid var(--tinta);font:600 22px Fraunces,ser
   <div class="et">Para que no haya sorpresas</div>
   <h2>Lo que va aparte</h2>
   <div class="aparte">
-    <div><b>Caja y factura (etapa 3)</b><p>Se cotiza al terminar la etapa 1, con base en cuántas facturas hacen al mes. Mientras, Microsip sigue funcionando como hoy.</p></div>
+    <div><b>Caja y factura (etapa 3)</b><p>Es un desarrollo aparte y se cotiza al terminar la etapa 1, con base en cuántas facturas hacen al mes. Mientras, Microsip sigue funcionando como hoy. Si su licencia vence pronto, les recomiendo renovarla una vez más: la caja se cambia con calma y ya probada, nunca a la carrera.</p></div>
     <div><b>Fotos y video profesionales</b><p>Opcional. Las redes arrancan con fotos y videos que tomen con el celular, más diseño con IA. Si quieren una sesión profesional, se cotiza aparte.</p></div>
     <div><b>Lo que se invierta en anuncios</b><p>Se paga directo a Meta (Facebook e Instagram) con su tarjeta. Ustedes deciden cuánto; les recomiendo empezar con poco y subir cuando veamos resultados.</p></div>
     <div><b>Después de los 3 meses</b><p>Lo pesado es arrancar. Con la línea de diseño y el sistema ya hechos, el acompañamiento de los meses siguientes cuesta menos. Con resultados en la mano decidimos juntos cómo seguir.</p></div>
