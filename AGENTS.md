@@ -15,7 +15,11 @@ Contexto del cliente: ficha `claude/clientes/ferreteria-libertad.md` en el proye
 - Worker `ferreterialibertad`. Cloudflare: Import a repository, build command vacío, deploy `npx wrangler deploy`, producción en `main`.
 - Mientras es vista previa: `ferreterialibertad.asesorsebas.com` y `<meta name="robots" content="noindex">` en `index.html`. **Quitar el noindex** cuando tenga su dominio propio.
 
+## Imagen para compartir
+
+- `diseno/og.html` (1200×630, Anton + Archivo Black) → captura a `public/og.jpg` (~80 KB). Etiquetas OG en `index.html` con URL absoluta de `ferreterialibertad.asesorsebas.com`: **cambiarla al dominio propio** cuando exista y pasar la liga por el Depurador de Facebook (Volver a extraer). Si se cambia la imagen, versionarla (`og.jpg?v=2`).
+
 ## Pendiente (estándar de sitios)
 
-- Favicon e íconos, imagen para compartir 1200×630 (`diseno/og.html` → `og.jpg`), etiquetas OG, datos estructurados `LocalBusiness`, dominio propio.
+- Favicon e íconos, datos estructurados `LocalBusiness`, dominio propio.
 - Horario completo, departamentos reales, foto del local, textos de la historia con el audio de Lizeth.
