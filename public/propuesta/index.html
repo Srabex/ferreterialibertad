@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Propuesta · Ferretería Libertad</title>
+<style>
+@page{size:letter;margin:0}
+:root{--tinta:#0F2A30;--palma:#1E5560;--menta:#7CC5B0;--msuave:#DDF0EA;--arena:#E3A857;--fondo:#F5F7F6;--linea:#D9E2E0;--tsuave:#4A5E62}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.55 Inter,system-ui,sans-serif;color:var(--tinta);background:#cfd8d6;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:8.5in;height:11in;background:#fff;margin:0 auto 24px;position:relative;overflow:hidden;padding:64px 68px 56px;page-break-after:always;break-after:page}
+@media print{body{background:#fff}.pg{margin:0}}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.2px}
+h2{font-size:34px;margin-bottom:10px}
+h3{font-size:20px}
+.et{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:1.5px;color:var(--palma);text-transform:uppercase;margin-bottom:12px}
+.et::before{content:"";width:26px;height:3px;background:var(--arena);border-radius:2px}
+.lead{font-size:17px;color:var(--tsuave);max-width:34em}
+.pie{position:absolute;left:68px;right:68px;bottom:30px;display:flex;justify-content:space-between;font-size:11px;color:var(--tsuave);border-top:1px solid var(--linea);padding-top:10px}
+/* portada */
+.cover{background:var(--fondo);padding:0}
+.cover .wm{position:absolute;right:-150px;top:150px;width:620px;opacity:.13}
+.cover .top{padding:62px 68px 0;position:relative}
+.cover .top img{height:58px}
+.cover .tit{position:relative;padding:120px 68px 0}
+.cover h1{font-size:56px;max-width:9.5em;line-height:1.05}
+.cover .sub{font-size:19px;color:var(--tsuave);max-width:27em;margin-top:22px}
+.cover .raya{width:70px;height:4px;background:var(--arena);border-radius:2px;margin-top:26px}
+.cover .cli{position:relative;margin:46px 68px 0;display:flex;align-items:center;gap:18px}
+.cover .cli img{height:86px;background:#fff;border-radius:10px;padding:8px 12px;box-shadow:0 2px 0 var(--linea)}
+.cover .cli span{font-size:14px;color:var(--tsuave)}
+.franja{position:absolute;left:0;right:0;bottom:0;background:var(--tinta);color:#fff;padding:30px 68px 34px}
+.franja .row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:24px}
+.franja small{display:block;color:var(--menta);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px}
+.franja b{font:600 17px/1.3 Fraunces,serif}
+.franja em{display:block;margin-top:20px;color:var(--menta);font-family:Fraunces,serif;font-style:italic;font-size:16px}
+/* bloques */
+.voz{display:grid;gap:12px;margin:22px 0 26px}
+.voz p{background:var(--fondo);border-radius:10px;padding:14px 18px;font-size:16px}
+.voz p b{color:var(--palma)}
+.palma{background:var(--palma);color:#fff;border-radius:14px;padding:24px 28px}
+.palma p{font:600 19px/1.35 Fraunces,serif}
+.palma p+p{margin-top:12px;font:15px/1.5 Inter,sans-serif;color:var(--msuave)}
+.etapas{display:grid;gap:14px;margin-top:22px}
+.etapa{display:grid;grid-template-columns:64px 1fr;gap:16px;border:1px solid var(--linea);border-radius:12px;padding:18px 20px}
+.etapa .n{width:54px;height:54px;border-radius:50%;background:var(--msuave);color:var(--palma);display:grid;place-items:center;font:600 24px Fraunces,serif}
+.etapa h3{margin-bottom:4px}
+.etapa p{color:var(--tsuave);font-size:14.5px}
+.etapa.off{background:var(--fondo);border-style:dashed}
+.etapa.off .n{background:#fff;border:1px dashed var(--linea)}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:2px 9px;border-radius:20px;background:var(--linea);color:var(--tinta);margin-left:6px;vertical-align:2px;font-family:Inter,sans-serif}
+.shot{border-radius:10px;border:1px solid var(--linea);box-shadow:0 10px 30px rgba(15,42,48,.12);width:100%}
+.ya{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.ya figure{margin:0}
+.ya figcaption{font-size:12.5px;color:var(--tsuave);margin-top:8px}
+.link{display:inline-block;margin-top:16px;font-weight:600;color:var(--palma);border-bottom:2px solid var(--arena)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.card{border:1px solid var(--linea);border-radius:12px;padding:20px 22px}
+.card .num{font:600 30px Fraunces,serif;color:var(--palma);display:inline-block;border-bottom:3px solid var(--arena);line-height:1.1;margin-bottom:10px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{font-size:14.5px;color:var(--tsuave)}
+table{width:100%;border-collapse:collapse;margin-top:20px;font-size:14.5px}
+th,td{border-bottom:1px solid var(--linea);padding:10px 12px;text-align:left;vertical-align:top}
+th{font-weight:600;font-size:13px;color:var(--tsuave)}
+thead th{border-bottom:2px solid var(--tinta)}
+td.c,th.c{text-align:center;width:150px}
+.rec{background:var(--msuave)}
+th.rec{color:var(--tinta)}
+.precio{font:600 30px/1.1 Fraunces,serif}
+.precio small{display:block;font:500 12px Inter,sans-serif;color:var(--tsuave);margin-top:4px}
+.si{color:var(--palma);font-weight:700}.no{color:#a9b5b3}
+.star{display:inline-block;background:var(--tinta);color:#fff;font-size:11px;font-weight:600;padding:3px 9px;border-radius:20px;margin-bottom:6px}
+.pagos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.pagos div{border:1px solid var(--linea);border-radius:10px;padding:12px 14px;font-size:13.5px}
+.pagos b{display:block;font:600 18px Fraunces,serif;margin-bottom:2px}
+.nota{font-size:13px;color:var(--tsuave);margin-top:14px}
+.aparte{display:grid;gap:12px;margin-top:18px}
+.aparte div{display:grid;grid-template-columns:200px 1fr;gap:16px;border-bottom:1px solid var(--linea);padding-bottom:12px}
+.aparte b{font:600 16px Fraunces,serif}
+.aparte p{font-size:14.5px;color:var(--tsuave)}
+.hib{background:var(--msuave);border-radius:14px;padding:24px 26px;margin-top:28px}
+.hib h3{font-size:22px;margin-bottom:4px}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.pasos div{background:#fff;border-radius:10px;padding:14px 16px;font-size:14px;color:var(--tsuave)}
+.pasos b{display:block;color:var(--tinta);font-size:15px;margin-bottom:4px}
+.casos{display:grid;gap:10px;margin-top:14px}
+.caso{display:grid;grid-template-columns:120px 1fr 1fr;gap:14px;font-size:13.5px;border-bottom:1px solid var(--linea);padding-bottom:10px}
+.caso b{font:600 15px Fraunces,serif}
+.caso span{color:var(--tsuave)}
+.caso i{font-style:normal;font-size:11px;color:var(--palma);font-weight:600;display:block}
+.need{columns:2;gap:24px;margin-top:12px;font-size:14px;color:var(--tsuave);list-style:none}
+.need li{break-inside:avoid;padding:6px 0 6px 18px;position:relative}
+.need li::before{content:"";position:absolute;left:0;top:13px;width:8px;height:8px;border-radius:50%;background:var(--menta)}
+.paso{background:var(--arena);border-radius:14px;padding:22px 26px;margin-top:24px;color:var(--tinta)}
+.paso h3{font-size:22px;margin-bottom:6px}
+.paso p{font-size:15px}
+.paso small{display:block;margin-top:10px;font-weight:600;font-size:13px}
+.firma{display:flex;align-items:center;gap:16px;margin-top:26px}
+.firma img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:var(--msuave)}
+.firma b{font:600 18px Fraunces,serif;display:block}
+.firma span{font-size:13.5px;color:var(--tsuave);display:block}
+.firma .as{margin-left:auto;height:44px}
+.dl{position:fixed;right:16px;bottom:16px;z-index:5;background:#0F2A30;color:#fff;text-decoration:none;font:600 15px Inter,sans-serif;padding:14px 20px;border-radius:30px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+@media print{.dl{display:none}}
+</style>
+</head>
+<body>
+<a class="dl" href="propuesta-ferreteria-libertad.pdf" download>Descargar PDF</a>
+
+<!-- 1 · Portada -->
+<section class="pg cover">
+  <img class="wm" src="img/isotipo.png" alt="">
+  <div class="top"><img src="img/logo-as.png" alt="Asesor Sebas"></div>
+  <div class="tit">
+    <h1>Ferretería Libertad vende más y tiene todo bajo control</h1>
+    <p class="sub">Una página que les trae clientes, un sistema sencillo para que nunca falte mercancía y redes que los den a conocer.</p>
+    <div class="raya"></div>
+  </div>
+  <div class="cli"><img src="img/libertad.png" alt="Ferretería Libertad"><span>Pekín 1801 esq. Av. Mirador<br>Chihuahua, Chih.</span></div>
+  <div class="franja">
+    <div class="row">
+      <div><small>Para</small><b>Lizeth y Jesús Raúl Anchondo<br>Ferretería Libertad</b></div>
+      <div><small>De</small><b>Sebastián Abramowicz<br>Asesor Sebas</b></div>
+      <div><small>Fecha</small><b>3 de diciembre<br>de 2026</b></div>
+    </div>
+    <em>Trabajando, fluyendo y disfrutando.</em>
+  </div>
+</section>
+
+<!-- 2 · Lo que entendí -->
+<section class="pg">
+  <div class="et">Lo que entendí</div>
+  <h2>Una ferretería querida, con el control en una sola cabeza</h2>
+  <p class="lead">Tres generaciones en el oficio, buen servicio y 4.6 estrellas en Google. Lo que platicamos, en sus palabras:</p>
+  <div class="voz">
+    <p><b>“Se nos acaba la mercancía</b> y a veces pedimos dos veces lo mismo.”</p>
+    <p><b>“No llevamos registro de nuestros clientes</b> y queremos empezar.”</p>
+    <p><b>“Todo el control vive en la cabeza de mi papá.”</b></p>
+    <p><b>“Microsip se nos hace complicado.</b> Facturamos mucho y queremos algo más moderno y sencillo.”</p>
+    <p><b>“No tenemos página ni redes.”</b></p>
+  </div>
+  <div class="palma">
+    <p>La plataforma es la herramienta; lo que ofrezco es la estrategia comercial.</p>
+    <p>La etapa 1 la llevo yo personalmente: estrategia, sistema y acompañamiento, con mi equipo detrás cuando haga falta.</p>
+  </div>
+  <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>2</span></div>
+</section>
+
+<!-- 3 · La oportunidad -->
+<section class="pg">
+  <div class="et">La oportunidad</div>
+  <h2>Dónde hoy se les escapan ventas</h2>
+  <p class="lead">No es falta de clientes: es que algunas ventas se van por detalles que un buen sistema resuelve.</p>
+  <div class="cards">
+    <div class="card"><span class="num">01</span><h3>“No lo tengo, se me acabó”</h3><p>Cada vez que falta un producto, el cliente se va a la ferretería de la otra cuadra. Con alertas de mínimo, eso deja de pasar.</p></div>
+    <div class="card"><span class="num">02</span><h3>Pedidos dobles</h3><p>Pedir dos veces lo mismo es dinero parado en el anaquel. El sistema avisa qué ya viene en camino.</p></div>
+    <div class="card"><span class="num">03</span><h3>Los encuentran, pero no pueden ver nada</h3><p>Tienen 92 opiniones en Google y no tienen página: quien los encuentra solo puede llamar. Otra ferretería de la zona ya paga anuncios.</p></div>
+    <div class="card"><span class="num">04</span><h3>Clientes que compran seguido, sin seguimiento</h3><p>Plomeros, electricistas y contratistas regresan cada semana. Registrarlos permite darles precio especial y que no se vayan.</p></div>
+  </div>
+  <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>3</span></div>
+</section>
+
+<!-- 4 · El camino -->
+<section class="pg">
+  <div class="et">El camino</div>
+  <h2>Paso a paso, sin poner en riesgo su facturación</h2>
+  <p class="lead">Arrancamos por lo que más les urge. Microsip sigue facturando hasta que lo nuevo esté probado.</p>
+  <div class="etapas">
+    <div class="etapa"><span class="n">1</span><div><h3>Que nunca falte</h3><p>Inventario con su catálogo (lo cargamos desde Microsip), aviso de “se está acabando” y lista de qué pedirle a cada proveedor, sin repetir lo que ya viene en camino.</p></div></div>
+    <div class="etapa"><span class="n">2</span><div><h3>Conocer a sus clientes</h3><p>Registro de clientes con su descuento, y la nota de presupuesto ahora digital: se manda por WhatsApp y se convierte en venta.</p></div></div>
+    <div class="etapa off"><span class="n">3</span><div><h3>Caja y factura propias <span class="tag">se cotiza aparte</span></h3><p>Cobrar y facturar en el mismo sistema para dejar Microsip. La cotizamos al terminar la etapa 1, ya con sus números de facturación.</p></div></div>
+  </div>
+  <div class="ya">
+    <figure><img class="shot" src="img/sitio.jpg" alt=""><figcaption>Su página: ya la pueden ver.</figcaption></figure>
+    <figure><img class="shot" src="img/panel.jpg" alt=""><figcaption>Muestra del sistema: qué pedir a cada proveedor.</figcaption></figure>
+  </div>
+  <a class="link" href="https://ferreterialibertad.asesorsebas.com">ferreterialibertad.asesorsebas.com</a>
+  <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>4</span></div>
+</section>
+
+<!-- 5 · Inversión -->
+<section class="pg">
+  <div class="et">Inversión</div>
+  <h2>Dos formas de empezar</h2>
+  <p class="lead">Les recomiendo el Plan Arranque: en 3 meses dejamos el sistema funcionando y a la ferretería dándose a conocer.</p>
+  <table>
+    <thead><tr><th></th><th class="c rec"><span class="star">★ Recomendado</span><br><span style="font:600 16px Fraunces,serif;color:var(--tinta)">Plan Arranque</span></th><th class="c"><span style="font:600 16px Fraunces,serif;color:var(--tinta)">Kickoff</span></th></tr></thead>
+    <tbody>
+      <tr><td>Duración</td><td class="c rec">3 meses</td><td class="c">1 mes</td></tr>
+      <tr><td>Estrategia de ventas</td><td class="c rec si">✓</td><td class="c si">✓</td></tr>
+      <tr><td>Página web de la ferretería</td><td class="c rec si">✓</td><td class="c si">✓</td></tr>
+      <tr><td>Etapa 1: inventario y pedidos a proveedores</td><td class="c rec si">✓</td><td class="c si">✓</td></tr>
+      <tr><td>Etapa 2: clientes, descuentos y cotizaciones</td><td class="c rec si">✓</td><td class="c no">—</td></tr>
+      <tr><td>Redes: Facebook e Instagram listos y publicaciones del mes</td><td class="c rec si">✓</td><td class="c no">—</td></tr>
+      <tr><td>Anuncios configurados y cuidados</td><td class="c rec si">✓</td><td class="c no">—</td></tr>
+      <tr><td>Comisión sobre ventas que lleguen por la página y anuncios</td><td class="c rec">Desde el inicio</td><td class="c">Desde el inicio</td></tr>
+      <tr><td><b>Inversión</b></td><td class="c rec"><span class="precio">$20,000<small>por los 3 meses</small></span></td><td class="c"><span class="precio">$6,000<small>el primer mes</small></span></td></tr>
+    </tbody>
+  </table>
+  <p class="nota">A precio normal, todo lo del Plan Arranque serían alrededor de $25,000.</p>
+  <h3 style="margin-top:22px">Cómo pagar el Plan Arranque</h3>
+  <div class="pagos">
+    <div><b>$20,000</b>de contado al arrancar</div>
+    <div><b>2 × $10,000</b>al arrancar y a mes y medio</div>
+    <div><b>3 × $7,000</b>uno cada mes</div>
+  </div>
+  <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>5</span></div>
+</section>
+
+<!-- 6 · Aparte + modelo híbrido -->
+<section class="pg">
+  <div class="et">Para que no haya sorpresas</div>
+  <h2>Lo que va aparte</h2>
+  <div class="aparte">
+    <div><b>Caja y factura (etapa 3)</b><p>Se cotiza al terminar la etapa 1, con base en cuántas facturas hacen al mes. Mientras, Microsip sigue funcionando como hoy.</p></div>
+    <div><b>Fotos y video profesionales</b><p>Opcional. Las redes arrancan con fotos y videos que tomen con el celular, más diseño con IA. Si quieren una sesión profesional, se cotiza aparte.</p></div>
+    <div><b>Lo que se invierta en anuncios</b><p>Se paga directo a Meta (Facebook e Instagram) con su tarjeta. Ustedes deciden cuánto; les recomiendo empezar con poco y subir cuando veamos resultados.</p></div>
+    <div><b>Después de los 3 meses</b><p>Con resultados en la mano decidimos juntos: seguir con acompañamiento mensual, renovar el plan o quedarse solo con el mantenimiento del sistema.</p></div>
+  </div>
+  <div class="hib">
+    <h3>Modelo híbrido: crecemos juntos</h3>
+    <p style="color:var(--tsuave);font-size:14.5px">Arrancamos sin descapitalizarlos, y a mí me conviene que vendan más.</p>
+    <div class="pasos">
+      <div><b>1 · Honorario fijo</b>El del plan o el kickoff. Paga el trabajo.</div>
+      <div><b>2 · Comisión desde el día uno</b>Un porcentaje que acordamos juntos, solo de las ventas que lleguen por la página y los anuncios.</div>
+      <div><b>3 · Números claros</b>Cada mensaje que llega por la página dice de dónde vino, y queda en el sistema.</div>
+    </div>
+  </div>
+  <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>6</span></div>
+</section>
+
+<!-- 7 · Cierre -->
+<section class="pg">
+  <div class="et">Por qué conmigo</div>
+  <h2>Negocios que ya trabajan así</h2>
+  <div class="casos">
+    <div class="caso"><b>ADoors<i>Industrial</i></b><span><i>Antes</i>Información regada en Trello, Excel y otros lados.</span><span><i>Ahora</i>Una sola plataforma: el dueño ve ventas, vendedores e instaladores en un panel.</span></div>
+    <div class="caso"><b>Abonhogar<i>Comercio</i></b><span><i>Antes</i>Sin catálogo digital ordenado.</span><span><i>Ahora</i>Sus clientes consultan y piden desde el catálogo.</span></div>
+    <div class="caso"><b>Yoga Studio<i>Bienestar</i></b><span><i>Antes</i>Tres herramientas separadas.</span><span><i>Ahora</i>Todo en una plataforma: reservas, alumnos y clases en línea.</span></div>
+  </div>
+  <h3 style="margin-top:26px">Lo que necesito de ustedes</h3>
+  <ul class="need">
+    <li>Su historia y lo que necesitan del sistema (audio o escrito).</li>
+    <li>Un Excel de Microsip con productos, precios y existencias.</li>
+    <li>La lista de clientes que ya facturan.</li>
+    <li>Acceso a su perfil de Google Maps.</li>
+    <li>Fotos del local y del mostrador, con el celular.</li>
+    <li>Quién va a usar el sistema y desde qué aparato.</li>
+  </ul>
+  <div class="paso">
+    <h3>Siguiente paso</h3>
+    <p>Elijan su opción y, con el primer pago, arrancamos esta misma semana con el inventario.</p>
+    <small>Propuesta válida por 15 días, hasta el 18 de diciembre de 2026.</small>
+  </div>
+  <div class="firma">
+    <img src="img/sebas.webp" alt="Sebastián Abramowicz">
+    <div><b>Sebastián Abramowicz</b><span>Estratega comercial · Asesor Sebas</span><span>WhatsApp 614 235 5166 · hola@asesorsebas.com · asesorsebas.com</span></div>
+    <img class="as" src="img/isotipo.png" alt="">
+  </div>
+  <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>7</span></div>
+</section>
+<script>
+{const f=()=>{const w=window.innerWidth;document.body.style.zoom=w<860?(w-16)/816:1};f();window.addEventListener('resize',f)}
+</script>
+</body>
+</html>

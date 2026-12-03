@@ -10,6 +10,11 @@ Contexto del cliente: ficha `claude/clientes/ferreteria-libertad.md` en el proye
 - `marca/`: logo original (PDF de CorelDRAW, vector), exportes PNG transparente y SVG. El logo **no se cambia**. Colores: rojo #ED1C24, negro #231F20, blanco; fondos grandes en rojo profundo (#a8191e → #8e1418).
 - `public/pj-llave.png`, `public/pj-tornillo.png`: personajes recortados del logo para el encabezado.
 
+## Otras páginas
+
+- `public/negro.html`: **versión negra** del inicio para comparar (héroe #161415 con línea roja; botón principal rojo). Si la eligen, se pasan sus cambios de CSS a `index.html` y se borra este archivo.
+- `public/propuesta/`: propuesta comercial del 3 dic 2026 (7 páginas carta, marca Asesor Sebas: Fraunces + Inter, colores Oasis). `index.html` se ve en el sitio (se escala solo en celular, botón "Descargar PDF") y `propuesta-ferreteria-libertad.pdf` es la versión para WhatsApp. Fuente también en `diseno/propuesta.html`; el PDF se genera con Playwright `page.pdf()` (Letter, márgenes 0, fondos impresos). noindex.
+
 ## Publicación
 
 - Worker `ferreterialibertad`. Cloudflare: Import a repository, build command vacío, deploy `npx wrangler deploy`, producción en `main`.
