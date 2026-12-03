@@ -75,6 +75,7 @@ th.rec{color:var(--tinta)}
 .pagos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
 .pagos div{border:1px solid var(--linea);border-radius:10px;padding:12px 14px;font-size:13.5px}
 .pagos b{display:block;font:600 18px Fraunces,serif;margin-bottom:2px}
+.pagos.dos{grid-template-columns:1fr 1fr}
 .ahorro{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
 .ahorro div{border:1px solid var(--linea);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--tsuave)}
 .ahorro b{display:block;color:var(--tinta);font-size:14px}
@@ -116,7 +117,7 @@ table.cmp tr.tot td{border-top:2px solid var(--tinta);font:600 22px Fraunces,ser
 .firma img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:var(--msuave)}
 .firma b{font:600 18px Fraunces,serif;display:block}
 .firma span{font-size:13.5px;color:var(--tsuave);display:block}
-.firma .as{margin-left:auto;height:44px}
+.firma img.as{margin-left:auto;width:auto;height:50px;border-radius:0;background:none;object-fit:contain;align-self:flex-end}
 .dl{position:fixed;right:16px;bottom:16px;z-index:5;background:#0F2A30;color:#fff;text-decoration:none;font:600 15px Inter,sans-serif;padding:14px 20px;border-radius:30px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
 @media print{.dl{display:none}}
 </style>
@@ -199,22 +200,22 @@ table.cmp tr.tot td{border-top:2px solid var(--tinta);font:600 22px Fraunces,ser
 <section class="pg">
   <div class="et">Inversión</div>
   <h2>Dos formas de empezar</h2>
-  <p class="lead">Les recomiendo el Plan Arranque: en 3 meses dejamos el sistema funcionando y a la ferretería dándose a conocer.</p>
+  <p class="lead"><b>Kickoff:</b> un mes para conocernos y ver si nos sentimos a gusto trabajando juntos. <b>Plan Arranque:</b> 3 meses con todo, y es el que les recomiendo.</p>
   <table>
     <thead><tr><th></th><th class="c rec"><span class="star">★ Recomendado</span><br><span style="font:600 16px Fraunces,serif;color:var(--tinta)">Plan Arranque</span></th><th class="c"><span style="font:600 16px Fraunces,serif;color:var(--tinta)">Kickoff</span></th></tr></thead>
     <tbody>
       <tr><td>Duración</td><td class="c rec">3 meses</td><td class="c">1 mes</td></tr>
       <tr><td>Estrategia de ventas</td><td class="c rec si">✓</td><td class="c si">✓</td></tr>
       <tr><td>Página web de la ferretería</td><td class="c rec si">✓</td><td class="c si">✓</td></tr>
-      <tr><td>Etapa 1: inventario y pedidos a proveedores</td><td class="c rec si">✓</td><td class="c si">✓</td></tr>
-      <tr><td>Etapa 2: clientes, descuentos y cotizaciones</td><td class="c rec si">✓</td><td class="c no">—</td></tr>
-      <tr><td>Redes: Facebook e Instagram listos y el contenido de cada mes (con IA y su identidad)</td><td class="c rec si">✓ 3 meses</td><td class="c">+ $3,000 al mes</td></tr>
-      <tr><td>Anuncios configurados y cuidados</td><td class="c rec si">✓ 3 meses</td><td class="c">+ $1,500 al mes</td></tr>
+      <tr><td>Plataforma básica: inventario y pedidos a proveedores</td><td class="c rec si">✓</td><td class="c si">✓</td></tr>
+      <tr><td>Plataforma completa: clientes, descuentos y cotizaciones</td><td class="c rec si">✓</td><td class="c no">—</td></tr>
+      <tr><td>Facebook e Instagram</td><td class="c rec">Contenido los 3 meses</td><td class="c">Vestirlas: perfil, portada y 1–2 publicaciones</td></tr>
+      <tr><td>Gestión de anuncios</td><td class="c rec si">✓ 3 meses</td><td class="c no">—</td></tr>
       <tr><td>Comisión sobre ventas que lleguen por la página y anuncios</td><td class="c rec">Desde el inicio</td><td class="c">Desde el inicio</td></tr>
       <tr><td><b>Inversión</b></td><td class="c rec"><span class="precio">$20,000<small>por los 3 meses</small></span></td><td class="c"><span class="precio">$6,000<small>el primer mes</small></span></td></tr>
     </tbody>
   </table>
-  <p class="lead" style="margin-top:26px">En la siguiente página: cuánto se ahorran con el Plan Arranque y cómo pagarlo.</p>
+  <p class="lead" style="margin-top:26px">En la siguiente página: cuánto cuesta cada camino a 3 meses y cuánto se ahorran con el plan.</p>
   <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>5</span></div>
 </section>
 
@@ -222,26 +223,23 @@ table.cmp tr.tot td{border-top:2px solid var(--tinta);font:600 22px Fraunces,ser
 <section class="pg">
   <div class="et">Inversión</div>
   <h2>Cuánto se ahorran con el Plan Arranque</h2>
-  <p class="lead">Lo mismo, comprado por separado o en el plan de 3 meses:</p>
+  <p class="lead">Lo que cuesta llegar al mismo punto en 3 meses, por cada camino:</p>
   <table class="cmp">
-    <thead><tr><th>Lo que incluye</th><th class="n">Por separado</th><th class="n rec">Plan Arranque</th></tr></thead>
+    <thead><tr><th></th><th class="n">Kickoff y luego<br>mes a mes</th><th class="n rec">Plan Arranque</th></tr></thead>
     <tbody>
-      <tr><td><b>Mes 1:</b> página + inventario y pedidos</td><td class="n">$6,000</td><td class="n rec">Incluido</td></tr>
-      <tr><td><b>Mes 2:</b> clientes, descuentos y cotizaciones</td><td class="n">$6,000</td><td class="n rec">Incluido</td></tr>
-      <tr><td><b>Redes</b> los 3 meses <span class="mut">($3,000 al mes)</span></td><td class="n">$9,000</td><td class="n rec">Incluido</td></tr>
-      <tr><td><b>Anuncios</b> los 3 meses <span class="mut">($1,500 al mes)</span></td><td class="n">$4,500</td><td class="n rec">Incluido</td></tr>
-      <tr class="tot"><td>Total</td><td class="n">$25,500</td><td class="n rec">$20,000</td></tr>
-      <tr><td>Equivale a</td><td class="n">$8,500 al mes</td><td class="n rec">$6,700 al mes</td></tr>
+      <tr><td><b>Mes 1</b> <span class="mut">· kickoff</span></td><td class="n">$6,000</td><td class="n rec" rowspan="3" style="vertical-align:middle">Todo incluido</td></tr>
+      <tr><td><b>Mes 2</b> <span class="mut">· plataforma, redes y gestión de anuncios</span></td><td class="n">$9,000</td></tr>
+      <tr><td><b>Mes 3</b> <span class="mut">· plataforma, redes y gestión de anuncios</span></td><td class="n">$9,000</td></tr>
+      <tr class="tot"><td>Total de los 3 meses</td><td class="n">$24,000</td><td class="n rec">$20,000</td></tr>
     </tbody>
   </table>
-  <div class="save"><span>Con el Plan Arranque se ahorran</span><b>$5,500</b></div>
+  <div class="save"><span>Con el Plan Arranque se ahorran</span><b>$4,000</b></div>
+  <p class="nota">En los dos caminos, lo que se invierta en anuncios se paga aparte, directo a Meta.</p>
   <h3 style="margin-top:34px">Cómo pagar el Plan Arranque</h3>
-  <div class="pagos">
+  <div class="pagos dos">
     <div><b>$20,000</b>de contado al arrancar</div>
     <div><b>2 × $10,000</b>al arrancar y a mes y medio</div>
-    <div><b>3 × $7,000</b>uno cada mes</div>
   </div>
-  <p class="nota">Si eligen el Kickoff ($6,000), las redes y los anuncios se pueden sumar cuando quieran: $3,000 y $1,500 al mes.</p>
   <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>6</span></div>
 </section>
 
@@ -253,7 +251,7 @@ table.cmp tr.tot td{border-top:2px solid var(--tinta);font:600 22px Fraunces,ser
     <div><b>Caja y factura (etapa 3)</b><p>Se cotiza al terminar la etapa 1, con base en cuántas facturas hacen al mes. Mientras, Microsip sigue funcionando como hoy.</p></div>
     <div><b>Fotos y video profesionales</b><p>Opcional. Las redes arrancan con fotos y videos que tomen con el celular, más diseño con IA. Si quieren una sesión profesional, se cotiza aparte.</p></div>
     <div><b>Lo que se invierta en anuncios</b><p>Se paga directo a Meta (Facebook e Instagram) con su tarjeta. Ustedes deciden cuánto; les recomiendo empezar con poco y subir cuando veamos resultados.</p></div>
-    <div><b>Después de los 3 meses</b><p>Con resultados en la mano decidimos juntos: seguir con acompañamiento mensual, renovar el plan o quedarse solo con el mantenimiento del sistema.</p></div>
+    <div><b>Después de los 3 meses</b><p>Lo pesado es arrancar. Con la línea de diseño y el sistema ya hechos, el acompañamiento de los meses siguientes cuesta menos. Con resultados en la mano decidimos juntos cómo seguir.</p></div>
   </div>
   <div class="hib">
     <h3>Modelo híbrido: crecemos juntos</h3>
@@ -293,6 +291,7 @@ table.cmp tr.tot td{border-top:2px solid var(--tinta);font:600 22px Fraunces,ser
   <div class="firma">
     <img src="img/sebas.webp" alt="Sebastián Abramowicz">
     <div><b>Sebastián Abramowicz</b><span>Estratega comercial · Asesor Sebas</span><span>WhatsApp 614 235 5166 · hola@asesorsebas.com · asesorsebas.com</span></div>
+    <img class="as" src="img/logo-tinta.png" alt="Asesor Sebas">
   </div>
   <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>8</span></div>
 </section>
