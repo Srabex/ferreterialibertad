@@ -10,6 +10,10 @@ Contexto del cliente: ficha `claude/clientes/ferreteria-libertad.md` en el proye
 - `marca/`: logo original (PDF de CorelDRAW, vector), exportes PNG transparente y SVG. El logo **no se cambia**. Colores: rojo #ED1C24, negro #231F20, blanco; fondos grandes en rojo profundo (#a8191e → #8e1418).
 - `public/pj-llave.png`, `public/pj-tornillo.png`: personajes recortados del logo para el encabezado.
 
+## Reglas de contenido
+
+- **Entrega a domicilio: solo cerca de la ferretería y sin costo** (el papá no cobra flete; dicho por Liz el 3 dic). Nunca escribir "entrega a domicilio" a secas ni prometer envíos lejos; usar "entrega sin costo en la zona" / "si estás cerca, te lo llevamos".
+
 ## Otras páginas
 
 - `public/negro.html`: **versión negra** del inicio para comparar (héroe #161415 con línea roja; botón principal rojo). Si la eligen, se pasan sus cambios de CSS a `index.html` y se borra este archivo.
@@ -22,7 +26,7 @@ Contexto del cliente: ficha `claude/clientes/ferreteria-libertad.md` en el proye
 
 ## Imagen para compartir
 
-- `diseno/og.html` (1200×630, Anton + Archivo Black) → captura a `public/og.jpg` (~80 KB). Etiquetas OG en `index.html` con URL absoluta de `ferreterialibertad.asesorsebas.com`: **cambiarla al dominio propio** cuando exista y pasar la liga por el Depurador de Facebook (Volver a extraer). Si se cambia la imagen, versionarla (`og.jpg?v=2`).
+- `diseno/og.html` (1200×630, Anton + Archivo Black) → captura a `public/og.jpg` (~80 KB). Etiquetas OG en `index.html` con URL absoluta de `ferreterialibertad.asesorsebas.com`: **cambiarla al dominio propio** cuando exista y pasar la liga por el Depurador de Facebook (Volver a extraer). Si se cambia la imagen, versionarla (hoy `og.jpg?v=2`, desde el 3 dic por el cambio de entrega).
 
 ## Pendiente (estándar de sitios)
 
