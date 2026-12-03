@@ -75,6 +75,8 @@ th.rec{color:var(--tinta)}
 .pagos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
 .pagos div{border:1px solid var(--linea);border-radius:10px;padding:12px 14px;font-size:13.5px}
 .pagos b{display:block;font:600 18px Fraunces,serif;margin-bottom:2px}
+.pagos .ref{border-color:var(--palma);border-width:2px}
+.reftag{display:inline-block;background:var(--msuave);color:var(--palma);font-size:10.5px;font-weight:600;padding:2px 8px;border-radius:20px;margin-bottom:6px}
 .pagos.dos{grid-template-columns:1fr 1fr}
 .ahorro{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
 .ahorro div{border:1px solid var(--linea);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--tsuave)}
@@ -236,10 +238,12 @@ table.cmp tr.tot td{border-top:2px solid var(--tinta);font:600 22px Fraunces,ser
   <div class="save"><span>Con el Plan Arranque se ahorran</span><b>$4,000</b></div>
   <p class="nota">En los dos caminos, lo que se invierta en anuncios se paga aparte, directo a Meta.</p>
   <h3 style="margin-top:34px">Cómo pagar el Plan Arranque</h3>
-  <div class="pagos dos">
+  <div class="pagos">
     <div><b>$20,000</b>de contado al arrancar</div>
     <div><b>2 × $10,000</b>al arrancar y a mes y medio</div>
+    <div class="ref"><span class="reftag">Por venir recomendados</span><b>3 × $7,000</b>un pago cada mes</div>
   </div>
+  <p class="nota">Por venir recomendados, también pueden pagarlo mes a mes: $21,000 en total, igual $3,000 menos que el kickoff y luego mes a mes.</p>
   <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>6</span></div>
 </section>
 
