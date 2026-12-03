@@ -81,6 +81,15 @@ th.rec{color:var(--tinta)}
 .ahorro span{display:block;margin:2px 0 6px}
 .ahorro em{font:600 17px Fraunces,serif;font-style:normal;color:var(--tinta)}
 .ahorro .si2{background:var(--msuave);border-color:var(--msuave)}
+table.cmp{font-size:15.5px;margin-top:22px}
+table.cmp td,table.cmp th{padding:13px 14px}
+table.cmp .n{text-align:right;width:170px;white-space:nowrap}
+table.cmp td.rec{font-weight:600;color:var(--palma)}
+table.cmp .mut{color:var(--tsuave)}
+table.cmp tr.tot td{border-top:2px solid var(--tinta);font:600 22px Fraunces,serif;color:var(--tinta)}
+.save{display:flex;justify-content:space-between;align-items:center;background:var(--msuave);border-radius:12px;padding:16px 22px;margin-top:16px}
+.save span{font-size:16px}
+.save b{font:600 30px Fraunces,serif}
 .nota{font-size:13px;color:var(--tsuave);margin-top:14px}
 .aparte{display:grid;gap:12px;margin-top:18px}
 .aparte div{display:grid;grid-template-columns:200px 1fr;gap:16px;border-bottom:1px solid var(--linea);padding-bottom:12px}
@@ -205,24 +214,38 @@ th.rec{color:var(--tinta)}
       <tr><td><b>Inversión</b></td><td class="c rec"><span class="precio">$20,000<small>por los 3 meses</small></span></td><td class="c"><span class="precio">$6,000<small>el primer mes</small></span></td></tr>
     </tbody>
   </table>
-  <div class="ahorro">
-    <div><b>Si lo arman por separado</b>
-      <span>Kickoff $6,000 · segundo mes de plataforma $6,000 · redes 3 × $3,000 · anuncios 3 × $1,500</span>
-      <em>$25,500 · como $8,500 al mes</em></div>
-    <div class="si2"><b>Con el Plan Arranque</b>
-      <span>Todo lo anterior por un solo precio</span>
-      <em>$20,000 · se ahorran $5,500</em></div>
-  </div>
-  <h3 style="margin-top:18px">Cómo pagar el Plan Arranque</h3>
+  <p class="lead" style="margin-top:26px">En la siguiente página: cuánto se ahorran con el Plan Arranque y cómo pagarlo.</p>
+  <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>5</span></div>
+</section>
+
+<!-- 6 · Ahorro y pagos -->
+<section class="pg">
+  <div class="et">Inversión</div>
+  <h2>Cuánto se ahorran con el Plan Arranque</h2>
+  <p class="lead">Lo mismo, comprado por separado o en el plan de 3 meses:</p>
+  <table class="cmp">
+    <thead><tr><th>Lo que incluye</th><th class="n">Por separado</th><th class="n rec">Plan Arranque</th></tr></thead>
+    <tbody>
+      <tr><td><b>Mes 1:</b> página + inventario y pedidos</td><td class="n">$6,000</td><td class="n rec">Incluido</td></tr>
+      <tr><td><b>Mes 2:</b> clientes, descuentos y cotizaciones</td><td class="n">$6,000</td><td class="n rec">Incluido</td></tr>
+      <tr><td><b>Redes</b> los 3 meses <span class="mut">($3,000 al mes)</span></td><td class="n">$9,000</td><td class="n rec">Incluido</td></tr>
+      <tr><td><b>Anuncios</b> los 3 meses <span class="mut">($1,500 al mes)</span></td><td class="n">$4,500</td><td class="n rec">Incluido</td></tr>
+      <tr class="tot"><td>Total</td><td class="n">$25,500</td><td class="n rec">$20,000</td></tr>
+      <tr><td>Equivale a</td><td class="n">$8,500 al mes</td><td class="n rec">$6,700 al mes</td></tr>
+    </tbody>
+  </table>
+  <div class="save"><span>Con el Plan Arranque se ahorran</span><b>$5,500</b></div>
+  <h3 style="margin-top:34px">Cómo pagar el Plan Arranque</h3>
   <div class="pagos">
     <div><b>$20,000</b>de contado al arrancar</div>
     <div><b>2 × $10,000</b>al arrancar y a mes y medio</div>
     <div><b>3 × $7,000</b>uno cada mes</div>
   </div>
-  <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>5</span></div>
+  <p class="nota">Si eligen el Kickoff ($6,000), las redes y los anuncios se pueden sumar cuando quieran: $3,000 y $1,500 al mes.</p>
+  <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>6</span></div>
 </section>
 
-<!-- 6 · Aparte + modelo híbrido -->
+<!-- 7 · Aparte + modelo híbrido -->
 <section class="pg">
   <div class="et">Para que no haya sorpresas</div>
   <h2>Lo que va aparte</h2>
@@ -241,10 +264,10 @@ th.rec{color:var(--tinta)}
       <div><b>3 · Números claros</b>Cada mensaje que llega por la página dice de dónde vino, y queda en el sistema.</div>
     </div>
   </div>
-  <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>6</span></div>
+  <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>7</span></div>
 </section>
 
-<!-- 7 · Cierre -->
+<!-- 8 · Cierre -->
 <section class="pg">
   <div class="et">Por qué conmigo</div>
   <h2>Negocios que ya trabajan así</h2>
@@ -270,9 +293,8 @@ th.rec{color:var(--tinta)}
   <div class="firma">
     <img src="img/sebas.webp" alt="Sebastián Abramowicz">
     <div><b>Sebastián Abramowicz</b><span>Estratega comercial · Asesor Sebas</span><span>WhatsApp 614 235 5166 · hola@asesorsebas.com · asesorsebas.com</span></div>
-    <img class="as" src="img/isotipo.png" alt="">
   </div>
-  <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>7</span></div>
+  <div class="pie"><span>Asesor Sebas · Propuesta para Ferretería Libertad</span><span>8</span></div>
 </section>
 <script>
 {const f=()=>{const w=window.innerWidth;document.body.style.zoom=w<860?(w-16)/816:1};f();window.addEventListener('resize',f)}
