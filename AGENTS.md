@@ -17,6 +17,7 @@ Contexto del cliente: ficha `claude/clientes/ferreteria-libertad.md` en el proye
 ## Otras páginas
 
 - `public/negro.html`: **versión negra** del inicio para comparar (héroe #161415 con línea roja; botón principal rojo). Si la eligen, se pasan sus cambios de CSS a `index.html` y se borra este archivo.
+- `diseno/carta.html` + `diseno/carta-pdf.py`: carta de acuerdo y confidencialidad (8 dic 2026), membretada Asesor Sebas (logo en encabezado, línea menta, pie con contacto y página). PDF con Playwright `display_header_footer`, márgenes 34/20/22 mm. No se publica.
 - `public/propuesta/`: propuesta comercial **v3 del 8 dic 2026** (aceptada): "Plan Completo 4 meses", **$32,480 IVA incluido en 4 pagos de $8,120**; Facturama anual pagado directo por el cliente; caja reemplaza Microsip por completo (v1 y v2 en el historial de git) (8 páginas carta, marca Asesor Sebas: Fraunces + Inter, colores Oasis). `index.html` se ve en el sitio (se escala solo en celular, botón "Descargar PDF") y `propuesta-ferreteria-libertad.pdf` es la versión para WhatsApp. Fuente también en `diseno/propuesta.html`; el PDF se genera con Playwright `page.pdf()` (Letter, márgenes 0, fondos impresos). noindex.
 
 ## Publicación
