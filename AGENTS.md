@@ -33,3 +33,11 @@ Contexto del cliente: ficha `claude/clientes/ferreteria-libertad.md` en el proye
 
 - Favicon e íconos, datos estructurados `LocalBusiness`, dominio propio.
 - Horario completo, departamentos reales, foto del local, textos de la historia con el audio de Lizeth.
+
+## Inventario y catálogo (9 dic 2026)
+
+- Export de Microsip Punto de Venta 7.22 (2 licencias, red ligera): **3,639 artículos**, solo clave/nombre/U.med/línea (falta existencia, precio, costo, proveedor). 36% sin clave; 182 líneas (38% en "VARIAS"; la línea "ABRAZADERAS" es el default de altas sin clave: 373, solo 31 reales); 15 registros que no son producto (VENTA DIARIA, Z, ZZZ…: ¿factura global?).
+- Catálogo limpio propuesto (familias por palabra clave, nombres corregidos, duplicados y pendientes marcados): "Catalogo Ferreteria Libertad 9 Dic - limpio v1.xlsx" (lo tiene Sebas; no está en el repo por ser dato del cliente). 14 familias.
+- Cruce con etiquetas del anaquel 2 (97): ~30 exactas, ~40 existen sin marca/medida, ~25 no están en Microsip. El anaquel manda (marca, medida, ubicación); Microsip aporta clave e historial.
+- Modelo de datos propuesto (variantes, unidades de venta metro/rollo, ubicaciones compartidas, existencias por ubicación bodega/piso, alias) y plan de captura: doc "Ferretería Libertad — plan del proyecto para Alonso" (https://claude.ai/artifact/2cRg5cSveC9piFFWnFekqd).
+- Captura: cierran la tienda 2 días después del 26 dic; 2 parejas, foto + audio por entrepaño; procesamos la noche del día 1.
