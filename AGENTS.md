@@ -41,3 +41,10 @@ Contexto del cliente: ficha `claude/clientes/ferreteria-libertad.md` en el proye
 - Cruce con etiquetas del anaquel 2 (97): ~30 exactas, ~40 existen sin marca/medida, ~25 no están en Microsip. El anaquel manda (marca, medida, ubicación); Microsip aporta clave e historial.
 - Modelo de datos propuesto (variantes, unidades de venta metro/rollo, ubicaciones compartidas, existencias por ubicación bodega/piso, alias) y plan de captura: doc "Ferretería Libertad — plan del proyecto para Alonso" (https://claude.ai/artifact/2cRg5cSveC9piFFWnFekqd).
 - Captura: cierran la tienda 2 días después del 26 dic; 2 parejas, foto + audio por entrepaño; procesamos la noche del día 1.
+
+## Dominio propio (26 dic 2026)
+- **ferreterialibertad.com** (comprado por Sebas en Cloudflare). `wrangler.jsonc` declara `routes` con `custom_domain` para la raíz, `www` y la vista previa vieja `ferreterialibertad.asesorsebas.com` (se deja para que las ligas viejas sigan sirviendo).
+- `index.html` ya sin `noindex`: canonical a `https://ferreterialibertad.com/`, OG/Twitter con URLs del dominio nuevo, datos estructurados `HardwareStore` (sin calificación: Google no acepta reseñas propias de negocios locales). Se quitó la nota "Departamentos de muestra" y el enlace "Acceso equipo" al panel de muestra (cuando exista la app real de Alonso, se enlaza ahí).
+- `negro.html`, `panel/` y `propuesta/` siguen con `noindex` y bloqueados en `robots.txt`. `sitemap.xml` solo con la portada.
+- Íconos: `favicon.ico`, `favicon-32.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` y `site.webmanifest`, todos del personaje tornillo recortado del logo vector (`marca/logo-libertad.svg`), sobre círculo blanco y fondo rojo #ED1C24. Es el mismo ícono que usa la app de inventario de Alonso.
+- Falta: Depurador de Facebook para la URL nueva, liga en Google Maps/Instagram/Facebook, horario completo y departamentos reales.

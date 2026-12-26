@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /propuesta/
+Disallow: /panel/
+Disallow: /negro.html
+Sitemap: https://ferreterialibertad.com/sitemap.xml

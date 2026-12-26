@@ -3,5 +3,11 @@
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public"
-  }
+  },
+  // Dominio propio (comprado por Sebas en Cloudflare, 26 dic 2026) + la vista previa vieja
+  "routes": [
+    { "pattern": "ferreterialibertad.com", "custom_domain": true },
+    { "pattern": "www.ferreterialibertad.com", "custom_domain": true },
+    { "pattern": "ferreterialibertad.asesorsebas.com", "custom_domain": true }
+  ]
 }
