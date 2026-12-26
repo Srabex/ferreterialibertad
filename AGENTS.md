@@ -54,3 +54,7 @@ Contexto del cliente: ficha `claude/clientes/ferreteria-libertad.md` en el proye
 - Redes (26 dic): página de Facebook "Ferretería Libertad" (facebook.com/profile.php?id=61598211836195, categoría Ferretería, correo ferreterialibertad85@gmail.com), foto de perfil del tornillo y portada en rojo profundo. Falta conectar WhatsApp (código al número de Liz) e Instagram.
 - Redes en el sitio (26 dic): pie de página con botones a Instagram (instagram.com/ferreterialibertad85) y Facebook (facebook.com/profile.php?id=61598211836195), íconos `#ig` y `#fb` en el sprite, y `sameAs` en los datos estructurados. Instagram es cuenta de Negocio (Ferretería), conectada a la página y dentro del portafolio comercial "Ferretería Libertad" en Meta.
 - WhatsApp oficial (26 dic): **+52 614 554 6562** (`const WA` en index.html y negro.html; `contactPoint` en datos estructurados). El fijo (614) 416 3777 es solo para llamadas locales. Antes se usaba el WhatsApp de Liz (614 119 9136).
+
+## Historia corregida (26 dic 2026)
+- Línea de tiempo oficial (igual en sitio, redes y manual): 1960 papá abre Ferretería Anchondo en el centro · 15 may 1985 nace Ferretería Libertad · oct 2006 llegan a Pekín y Mirador.
+- "Papá" = el papá de Raúl (el abuelo de Liz); se dice "papá" porque Raúl sigue al mando. Ya no usar "abuelo" ni "hace cinco años"/2021.
