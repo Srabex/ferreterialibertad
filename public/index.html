@@ -22,7 +22,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HardwareStore","name":"Ferretería Libertad","url":"https://ferreterialibertad.com/","image":"https://ferreterialibertad.com/og.jpg","logo":"https://ferreterialibertad.com/icon-512.png","telephone":"+52 614 416 3777","foundingDate":"1985","address":{"@type":"PostalAddress","streetAddress":"Calle Pekín 1801, esq. Av. Mirador, col. Mirador","addressLocality":"Chihuahua","addressRegion":"Chihuahua","postalCode":"31205","addressCountry":"MX"},"hasMap":"https://maps.app.goo.gl/zm4KspiQLgLFEqZX7","areaServed":"Chihuahua, Chihuahua"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HardwareStore","name":"Ferretería Libertad","url":"https://ferreterialibertad.com/","image":"https://ferreterialibertad.com/og.jpg","logo":"https://ferreterialibertad.com/icon-512.png","telephone":"+52 614 416 3777","foundingDate":"1985","address":{"@type":"PostalAddress","streetAddress":"Calle Pekín 1801, esq. Av. Mirador, col. Mirador","addressLocality":"Chihuahua","addressRegion":"Chihuahua","postalCode":"31205","addressCountry":"MX"},"hasMap":"https://maps.app.goo.gl/zm4KspiQLgLFEqZX7","areaServed":"Chihuahua, Chihuahua","sameAs":["https://www.facebook.com/profile.php?id=61598211836195","https://www.instagram.com/ferreterialibertad85/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
@@ -142,6 +142,10 @@ dt{font-weight:800}dd{margin:0}
 
 footer{background:var(--ink);color:#cfc9c6;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;align-items:center}
+.social{display:flex;gap:10px;align-items:center}
+.social a{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-weight:600;padding:8px 12px;border:1px solid #4a4446;border-radius:999px}
+.social a:hover{background:var(--red);border-color:var(--red)}
+.social svg{width:18px;height:18px}
 footer .mark{transform:skewX(-6deg) scale(.9);transform-origin:left}
 .fab{position:fixed;right:16px;bottom:16px;z-index:20;width:60px;height:60px;border-radius:50%;background:#1faa53;color:#fff;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3)}
 .fab svg{width:32px;height:32px}
@@ -150,6 +154,8 @@ footer .mark{transform:skewX(-6deg) scale(.9);transform-origin:left}
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.2h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.3H7.4V14h2.8v8h3.3Z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></symbol>
   <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
   <symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
   <symbol id="d-plo" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" d="M6 18h14v12H6zM20 22h12a6 6 0 0 1 6 6v12h-8V30h-10"/></symbol>
@@ -278,6 +284,7 @@ footer .mark{transform:skewX(-6deg) scale(.9);transform-origin:left}
 <footer class="band"><div class="wrap">
   <a class="mark" href="#inicio"><small>FERRETERÍA</small><b>LIBERTAD</b></a>
   <span>Pekín 1801 esq. Av. Mirador · Chihuahua, Chih. · (614) 416 3777</span>
+  <span class="social"><a href="https://www.instagram.com/ferreterialibertad85/" target="_blank" rel="noopener" aria-label="Instagram de Ferretería Libertad"><svg><use href="#ig"/></svg>Instagram</a><a href="https://www.facebook.com/profile.php?id=61598211836195" target="_blank" rel="noopener" aria-label="Facebook de Ferretería Libertad"><svg><use href="#fb"/></svg>Facebook</a></span>
   <span>© <span id="anio"></span> Ferretería Libertad</span>
 </div></footer>
 
