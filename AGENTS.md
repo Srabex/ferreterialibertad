@@ -48,3 +48,7 @@ Contexto del cliente: ficha `claude/clientes/ferreteria-libertad.md` en el proye
 - `negro.html`, `panel/` y `propuesta/` siguen con `noindex` y bloqueados en `robots.txt`. `sitemap.xml` solo con la portada.
 - Íconos: `favicon.ico`, `favicon-32.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` y `site.webmanifest`, todos del personaje tornillo recortado del logo vector (`marca/logo-libertad.svg`), sobre círculo blanco y fondo rojo #ED1C24. Es el mismo ícono que usa la app de inventario de Alonso.
 - Falta: Depurador de Facebook para la URL nueva, liga en Google Maps/Instagram/Facebook, horario completo y departamentos reales.
+
+## Rojo profundo (26 dic 2026)
+- Decisión de Sebas: el rojo de marca pasa de #ED1C24 a **#C8102E** (rojo profundo: menos chillante y mejor contraste con texto blanco). Se cambió en `index.html`, `negro.html` (`--red`, `theme-color`), `site.webmanifest`, y se recoloreó el rojo de `logo.webp`, `pj-llave.png`, `pj-tornillo.png` y todos los íconos del tornillo. El logo vector original (`marca/logo-libertad.svg`) se queda como archivo histórico.
+- Redes (26 dic): página de Facebook "Ferretería Libertad" (facebook.com/profile.php?id=61598211836195, categoría Ferretería, correo ferreterialibertad85@gmail.com), foto de perfil del tornillo y portada en rojo profundo. Falta conectar WhatsApp (código al número de Liz) e Instagram.
